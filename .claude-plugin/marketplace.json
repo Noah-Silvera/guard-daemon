@@ -1,0 +1,13 @@
+{
+  "name": "guard-daemon",
+  "owner": {
+    "name": "Noah Silvera"
+  },
+  "plugins": [
+    {
+      "name": "guard-daemon",
+      "source": "./",
+      "description": "A resident local server that runs Claude Code guard hooks in-process instead of one shell process per hook: generic guard ports, enforce and shadow modes, nonce-bound owner overrides, and an installer that takes the user and paths as arguments."
+    }
+  ]
+}

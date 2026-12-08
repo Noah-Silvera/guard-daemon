@@ -1,0 +1,9 @@
+{
+  "name": "guard-daemon",
+  "version": "0.1.0",
+  "description": "A resident local server that runs Claude Code guard hooks in-process instead of one shell process per hook: generic guard ports, enforce and shadow modes, nonce-bound owner overrides, and an installer that takes the user and paths as arguments.",
+  "author": {
+    "name": "Noah Silvera"
+  },
+  "license": "MIT"
+}
